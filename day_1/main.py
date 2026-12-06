@@ -10,7 +10,7 @@ def sort_numbers(number_dict: dict[int, int]) -> list[tuple[int, int]]:
     return sorted(number_dict.items(), key=lambda item: item[1], reverse=False)
 
 def main():
-    with open("puzzle input.txt") as f:
+    with open("input.txt") as f:
         file_contents = f.read()
     numbers = []
     for number in file_contents.split("\n"):
